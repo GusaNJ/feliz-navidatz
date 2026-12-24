@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feliz Navidatz</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<main id="carta" class="pantalla">
+  <div class="tarjeta">
+    <span>25 · Diciembre</span>
+    <h1>Esto es para vos feliz navidatz, te quiero viadita💜</h1>
+    <button id="abrir">Abrir caja de vinilos</button>
+  </div>
+</main>
+
+<main id="sala" class="pantalla" hidden>
+  <header><div class="ancho">
+    <div>
+      <h1>Patricio Rey y sus Redonditos de Ricota</h1>
+      <p>Elegí un álbum · Pasá el mouse para asomar un vinilo</p>
+    </div>
+    <button id="volver">← Volver al mensaje</button>
+  </div></header>
+  <div class="ancho">
+    <nav id="pestanas" aria-label="Álbumes"></nav>
+    <div class="columnas">
+      <section class="caja">
+        <div class="escena" id="escena">
+          <svg viewBox="0 0 470 590" aria-hidden="true">
+            <defs>
+              <pattern id="tela" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 .5H4M.5 0V4" stroke="#fff" stroke-opacity=".035"/><path d="M0 2.5H4M2.5 0V4" stroke="#000" stroke-opacity=".35"/></pattern>
+            </defs>
+            <path d="M10 208L140 45L398 6Q410 5 411 18L412 34L182 84L48 226Z" fill="#1d1c21"/>
+            <path d="M10 208L140 45L398 6Q410 5 411 18L412 34L182 84L48 226Z" fill="url(#tela)"/>
+            <path d="M140 48L398 8L411 36L156 84Z" fill="#29282e" stroke="#000"/>
+            <path d="M150 56L396 17M156 76L402 33M28 208L146 62" stroke="#777" stroke-opacity=".4" stroke-dasharray="4 3" fill="none"/>
+            <path d="M17 208L180 130L457 215L220 290Z" fill="#0c0b0e"/>
+            <path d="M24 205L176 136M30 209L180 141M36 213L186 146M42 217L192 151" stroke="#8a7a63" stroke-width="3" opacity=".55"/>
+          </svg>
+          <svg class="frente" viewBox="0 0 470 590">
+            <ellipse cx="240" cy="560" rx="220" ry="22" fill="#000" opacity=".45"/>
+            <path class="solido" d="M17 208L220 290L224 568Q222 576 212 571L30 473Z" fill="#19181d"/>
+            <path class="solido" d="M220 290L457 215L448 482Q448 489 440 492L224 568Z" fill="#232227"/>
+            <path d="M17 208L220 290L224 568L30 473ZM220 290L457 215L448 486L224 568Z" fill="url(#tela)"/>
+            <path d="M17 208L220 290L457 215" fill="none" stroke="#3a383f" stroke-width="7" stroke-linejoin="round"/>
+            <path d="M220 292L224 566M28 222L216 298M224 298L448 227M38 462L218 560M230 556L440 481" fill="none" stroke="#888" stroke-opacity=".3" stroke-dasharray="4 3"/>
+            <path d="M48 272C40 350 50 405 82 414S128 385 130 320" fill="none" stroke="#09090b" stroke-width="20" stroke-linecap="round"/>
+            <path d="M48 272C40 350 50 405 82 414S128 385 130 320" fill="none" stroke="#2e2d33" stroke-width="13" stroke-linecap="round"/>
+            <g transform="translate(290 320) skewY(-17.6)">
+              <rect y="0" width="122" height="24" rx="7" fill="#101013" stroke="#3a383f"/>
+              <rect x="22" y="6" width="78" height="10" rx="5" fill="#2e2d33"/>
+              <circle cx="11" cy="12" r="5" fill="#8f8d96"/><circle cx="111" cy="12" r="5" fill="#8f8d96"/>
+            </g>
+            <g transform="translate(290 422) skewY(-17.6)" text-anchor="middle" font-family="'Segoe Print','Bradley Hand',cursive">
+              <rect width="112" height="92" rx="4" fill="#111014" stroke="#44424a"/>
+              <rect x="10" y="10" width="92" height="72" fill="#ebe4d6"/>
+              <text x="56" y="34" font-size="16" fill="#221d28">con cariño</text>
+              <text x="56" y="56" font-size="16" fill="#221d28">Gusa 💜</text>
+              <path d="M18 63H94" stroke="#998f80"/>
+              <text x="56" y="76" font-size="8.5" fill="#443c4c" id="rotulo"></text>
+            </g>
+          </svg>
+        </div>
+        <div class="paginas">
+          <button id="antes" aria-label="Temas anteriores">‹</button>
+          <span id="cuenta"></span>
+          <button id="despues" aria-label="Temas siguientes">›</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="tornamesa" id="tornamesa">
+          <svg viewBox="0 0 405 322">
+            <defs>
+              <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#f1f0f4"/><stop offset=".5" stop-color="#77747f"/><stop offset="1" stop-color="#cfcdd4"/></linearGradient>
+              <linearGradient id="plinto" x2="0" y2="1"><stop stop-color="#302f35"/><stop offset="1" stop-color="#1a191d"/></linearGradient>
+            </defs>
+            <rect x="0" y="2" width="405" height="320" rx="3" fill="url(#metal)"/>
+            <rect x="8" y="2" width="389" height="320" fill="url(#plinto)"/>
+            <path d="M52 2V-3H94V2M330 2V-3H372V2" fill="#55535c"/>
+            <circle cx="175" cy="162" r="154" fill="#08080a" opacity=".6"/>
+            <circle cx="175" cy="160" r="150" fill="#4a4851"/>
+            <g class="gira estrobo" fill="none" stroke="#dddbe3">
+              <circle cx="175" cy="160" r="144" stroke-width="4" stroke-dasharray="2.5 3.2"/>
+              <circle cx="175" cy="160" r="137" stroke-width="2.5" stroke-dasharray="1.5 4"/>
+            </g>
+            <circle cx="175" cy="160" r="133" fill="#111014"/>
+            <circle cx="175" cy="160" r="4" fill="url(#metal)"/>
+            <circle cx="40" cy="36" r="19" fill="url(#metal)"/><circle cx="40" cy="36" r="4" fill="#222"/>
+            <circle cx="300" cy="28" r="5" fill="#0b0b0d" stroke="#66636e"/>
+            <circle cx="350" cy="68" r="39" fill="#151418" stroke="#45434c"/><circle cx="350" cy="68" r="25" fill="#2b2a30" stroke="#6d6a75"/>
+            <circle cx="384" cy="84" r="9" fill="#333138" stroke="#8a8792" stroke-dasharray="2 2"/>
+            <rect x="366" y="190" width="18" height="96" rx="2" fill="#111014" stroke="#47454e"/>
+            <path d="M375 196V280" stroke="#000" stroke-width="3"/><rect x="367" y="228" width="16" height="11" fill="url(#metal)"/>
+            <circle cx="358" cy="234" r="2.5" fill="#f0913a"/><circle cx="346" cy="262" r="6" fill="url(#metal)"/>
+            <circle cx="32" cy="250" r="14" fill="#141317" stroke="#77747f" stroke-width="2"/><path d="M40 239A14 14 0 0 1 45 256" fill="none" stroke="#f0913a" stroke-width="2"/>
+            <g class="start" id="start"><rect x="16" y="280" width="36" height="28" rx="2" fill="url(#metal)"/><text x="34" y="297" font-size="5" text-anchor="middle" fill="#222">START·STOP</text></g>
+            <path d="M66 303h18M88 303h18" stroke="#aaa7b2" stroke-width="6"/><path d="M80 303h4" stroke="#f0913a" stroke-width="6"/>
+            <rect x="252" y="295" width="26" height="12" rx="6" fill="#17161a" stroke="#77747f"/><circle cx="259" cy="301" r="4" fill="url(#metal)"/>
+          </svg>
+          <div id="plato"></div>
+          <div class="brazo">
+            <svg viewBox="0 0 405 322">
+              <g>
+                <path d="M348 66L360 30" stroke="#8d8a95" stroke-width="7"/>
+                <rect x="348" y="10" width="28" height="24" rx="4" fill="url(#metal)" transform="rotate(20 362 22)"/>
+                <path d="M348 66C345 112 342 135 322 165S292 208 274 228" fill="none" stroke="#bcbac4" stroke-width="7" stroke-linecap="round"/>
+                <path d="M347 66C344 112 341 134 321 164S291 207 273 227" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+                <rect x="254" y="222" width="20" height="34" rx="3" fill="url(#metal)" transform="rotate(42 264 238)"/>
+                <path d="M258 236l10 9M263 230l10 9" stroke="#222" stroke-width="2"/>
+                <circle cx="348" cy="66" r="13" fill="url(#metal)"/><circle cx="348" cy="66" r="5" fill="#333"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <h2 id="titulo"></h2>
+        <p class="sub" id="sub"></p>
+        <p class="resena" id="resena"></p>
+        <div class="controles">
+          <button id="pausa">⏸ Pausar</button>
+          <span aria-hidden="true">🔊</span>
+          <input type="range" id="volumen" min="0" max="1" step="0.01" value="0.8" aria-label="Volumen">
+        </div>
+        <p class="estado" id="estado" aria-live="polite"></p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<script>
+// Ruta de cada portada, sin extensión: se prueba .jpg, .jpeg, .png y .webp
+const PORTADAS_POR_ALBUM = {
+  "gulp":"portadas/gulp", "oktubre":"portadas/oktubre", "un-baion":"portadas/un-baion",
+  "bang-bang":"portadas/bang-bang", "la-mosca":"portadas/la-mosca", "lobo-suelto":"portadas/lobo-suelto",
+  "cordero-atado":"portadas/cordero-atado", "luzbelito":"portadas/luzbelito",
+  "ultimo-bondi":"portadas/ultimo-bondi", "momo-sampler":"portadas/momo-sampler"
+};
+const cachePortadas = {};
+
+function resolverPortada(clave){
+  return cachePortadas[clave] ||= new Promise(resolver => {
+    const rutas = ["jpg","jpeg","png","webp"].map(ext => `${PORTADAS_POR_ALBUM[clave]}.${ext}`);
+    const probar = i => {
+      if (i === rutas.length) return resolver(null);
+      const img = new Image();
+      img.onload = () => resolver(rutas[i]);
+      img.onerror = () => {
+        console.warn(`[portadas] No se pudo cargar (404 o archivo dañado): ${new URL(rutas[i], location.href).href}`);
+        probar(i + 1);
+      };
+      img.src = rutas[i];
+    };
+    probar(0);
+  });
+}
+
+// Funda oscura de respaldo que dice qué archivo falta
+function respaldo(clave){
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#1d1a24"/>
+    <circle cx="100" cy="100" r="62" fill="none" stroke="#4d2b63" stroke-width="2"/>
+    <g fill="#a39cab" font-family="sans-serif" text-anchor="middle"><text x="100" y="66" font-size="14">Falta la portada</text>
+    <text x="100" y="86" font-size="11">${PORTADAS_POR_ALBUM[clave]}.jpg</text></g></svg>`;
+  return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+}
+
+function album(corto, nombre, ...discos){
+  const temas = discos.flatMap(([portada, lista]) => lista.split("|").map(titulo => ({titulo, portada})));
+  return {corto, nombre, temas: temas.map((t, i) => {
+    const archivo = t.titulo.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    return {titulo:t.titulo, album:nombre, portada:t.portada, audio:`audio/${archivo}.mp3`,
+      resena: RESENAS[archivo] || `Tema ${i + 1} de ${temas.length}. Subí el volumen y dejalo girar.`};
+  })};
+}
+
+const RESENAS = {
+  "la-bestia-pop":"Un arranque fiestero y filoso, ideal para abrir la noche.",
+  "fuegos-de-oktubre":"Una apertura intensa que marca el clima de todo el disco.",
+  "jijiji":"El del pogo más grande del mundo.",
+  "un-angel-para-tu-soledad":"Compañía en forma de canción, de las más queridas."
+};
+
+const SECCIONES_ALBUMES = [
+  album("Gulp! (1985)", "Gulp! (1985)", ["gulp",
+    "Barbazul versus el amor letal|La bestia pop|Roto y mal parado|Pierre, el vitricida|Unos pocos peligros sensatos|Yo no me caí del cielo|Te voy a atornillar|Superlógico|Ñam fri frufi fali fru|El infierno está encantador esta noche|Criminal mambo"]),
+  album("Oktubre (1986)", "Oktubre (1986)", ["oktubre",
+    "Fuegos de Oktubre|Preso en mi ciudad|Música para pastillas|Semen-up|Divina TV Führer|Motor psico|Jijiji|Canción para naufragios|Ya nadie va a escuchar tu remera"]),
+  album("Un baión... (1988)", "Un baión para el ojo idiota (1988)", ["un-baion",
+    "Masacre en el puticlub|Noticias de ayer|Aquella solitaria vaca cubana|Todo preso es político|Vencedores vencidos|Vamos las bandas|Ella debe estar tan linda|Todo un palo"]),
+  album("¡Bang! ¡Bang! (1989)", "¡Bang! ¡Bang! (1989)", ["bang-bang",
+    "Héroe del whisky|Rock para los dientes|La parabellum del buen psicópata|Un pacman en el Savoy|Nadie es perfecto|Esa estrella era mi lujo|Maldición, va a ser un día hermoso|Ropa sucia|Nuestro amo juega al esclavo"]),
+  album("La mosca y la sopa (1991)", "La mosca y la sopa (1991)", ["la-mosca",
+    "Toxi-taxi|Fusilados por la Cruz Roja|Un poco de amor francés|Mi perro dinamita|Blues de la artillería|Tarea fina|El pibe de los astilleros|Nueva Roma|Salando las heridas|Queso ruso"]),
+  album("Lobo suelto (1993)", "Lobo suelto, cordero atado (1993)", ["lobo-suelto",
+    "Invocación|Rock para el Negro Atila|Sorpresa de Shangai|Shopping disco-zen|Un ángel para tu soledad|Buenas noticias|Susanita|Capricho magyar|Espejismo|Gran lady|La hija del fletero|El lobo caído|Sushi"]),
+  album("Cordero atado (1993)", "Lobo suelto, cordero atado (1993)", ["cordero-atado",
+    "Yo caníbal|Ladrón de mi cerebro|¡Es hora de levantarse, querido! (¿dormiste bien?)|Perdiendo el tiempo|Caña seca y un membrillo|Soga de Caín|Lavi-rap|El arte del buen comer|¡Lobo, estás?|Botija rapado|San Telmo|Etiqueta negra"]),
+  album("Luzbelito (1996)", "Luzbelito (1996)", ["luzbelito",
+    "Luzbelito y las sirenas|¡Cruz diablo!|Ella baila con todos|Fanfarria del cabrío|Nuotatori professionisti|Blues de la libertad|La dicha no es una cosa alegre|¡Me matan, limón!|Rock yugular|Mariposa Pontiac / Rock del país|Juguetes perdidos"]),
+  album("Último bondi (1998)", "Último bondi a Finisterre (1998)", ["ultimo-bondi",
+    "Las increíbles andanzas del Capitán Buscapina en Cybersiberia|Estás frito, angelito|El árbol del gran bonete|Gualicho|Pogo|Alien Duce|La pequeña novia del carioca|Drogocop|Scaramanzia|¡Esto es to-to-todo amigos!"]),
+  album("Momo Sampler (2000)", "Momo Sampler (2000)", ["momo-sampler",
+    "Templo de Momo|Morta punto com|La murga de los renegados|Dr. Saturno|La murga de la virgencita|Pool, averna y papusa|Murga purga|Sheriff|Pensando como una acelga|Una piba con la remera de Greenpeace|Rato molhado"])
+];
+
+
+const $ = id => document.getElementById(id);
+const VENTANA = 6;
+const audio = new Audio();
+audio.loop = true;
+let ctx, tono, ganancia, actual = null, seccion, inicio = 0, sonando = false, montado = false, fallo = false, turno = 0, serie = 0;
+
+function crear(etiqueta, clase, texto){
+  const e = document.createElement(etiqueta);
+  if (clase) e.className = clase;
+  if (texto) e.textContent = texto;
+  return e;
+}
+
+// Disco con surcos, etiqueta ciruela y textos curvos
+function disco(tema){
+  const d = crear("span", "disco"), id = "arco" + (++serie);
+  let surcos = "";
+  for (let r = 47; r < 98; r += 3.5) surcos += `<circle cx="100" cy="100" r="${r}"/>`;
+  d.innerHTML = `<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="100" fill="#08080a"/>
+    <g fill="none" stroke="#2a2930" stroke-width=".8">${surcos}</g><circle cx="100" cy="100" r="42" fill="#4d2b63"/>
+    <path id="${id}a" d="M68 100a32 32 0 0 1 64 0" fill="none"/><path id="${id}b" d="M62 100a38 38 0 0 0 76 0" fill="none"/>
+    <g fill="#f1ebf7" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif">
+      <text font-size="9" font-weight="700"><textPath href="#${id}a" startOffset="50%"></textPath></text>
+      <text font-size="7.5" font-style="italic"><textPath href="#${id}b" startOffset="50%">con cariño Gusa</textPath></text>
+    </g><circle cx="100" cy="100" r="3.5" fill="#d5d2dc"/></svg>`;
+  const t = tema.titulo;
+  d.querySelector("textPath").textContent = t.length > 22 ? t.slice(0, 20) + "…" : t;
+  return d;
+}
+
+const buscar = tema => [...$("escena").querySelectorAll(".vinilo")].find(v => v.dataset.audio === tema.audio);
+
+function pintarCaja(){
+  $("escena").querySelectorAll(".vinilo").forEach(v => v.remove());
+  const visibles = seccion.temas.slice(inicio, inicio + VENTANA);
+  visibles.forEach((tema, i) => {
+    const v = crear("button", "vinilo" + (i === 0 || i === 3 ? " asoma" : "") + (actual?.audio === tema.audio ? " fuera" : ""));
+    const t = .04 + i * .13;
+    v.style.left = `calc(var(--u) * ${228 - 203 * t})`;
+    v.style.top = `calc(var(--u) * ${175 - 82 * t})`;
+    v.style.zIndex = 10 - i;
+    v.dataset.audio = tema.audio;
+    v.title = tema.titulo;
+    v.setAttribute("aria-label", "Poner " + tema.titulo);
+    const funda = crear("span", "funda");
+    const img = new Image();
+    img.alt = "Portada de " + tema.album;
+    img.src = respaldo(tema.portada);
+    resolverPortada(tema.portada).then(ruta => {
+      if (!ruta) return;
+      img.src = ruta;
+      funda.classList.add("con-foto");
+    });
+    funda.append(img, crear("i", "", "con cariño Gusa"), crear("b", "", tema.titulo));
+    v.append(disco(tema), funda);
+    v.onclick = () => elegir(tema);
+    $("escena").append(v);
+  });
+  const total = seccion.temas.length;
+  $("cuenta").textContent = `Temas ${inicio + 1}–${inicio + visibles.length} de ${total}`;
+  $("antes").disabled = inicio === 0;
+  $("despues").disabled = inicio + VENTANA >= total;
+}
+
+function pasar(paso){
+  const nuevo = Math.max(0, Math.min(seccion.temas.length - VENTANA, inicio + paso));
+  if (nuevo === inicio) return false;
+  inicio = nuevo;
+  pintarCaja();
+  return true;
+}
+
+function mostrarAlbum(i){
+  seccion = SECCIONES_ALBUMES[i];
+  inicio = 0;
+  [...$("pestanas").children].forEach((b, n) => b.setAttribute("aria-pressed", n === i));
+  $("rotulo").textContent = seccion.corto;
+  pintarCaja();
+}
+
+function volar(tema, desde, hasta, alLlegar){
+  const medir = el => {
+    const r = el.getBoundingClientRect(), lado = el.offsetWidth;
+    return {left:r.left + r.width/2 - lado/2, top:r.top + r.height/2 - lado/2, width:lado};
+  };
+  const a = medir(desde), b = medir(hasta), d = disco(tema);
+  d.classList.add("volando");
+  document.body.append(d);
+  const px = o => ({left:o.left+"px", top:o.top+"px", width:o.width+"px"});
+  const medio = {left:(a.left+b.left)/2, top:Math.min(a.top,b.top)-90, width:(a.width+b.width)/2};
+  const quieto = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  d.animate([px(a), px(medio), px(b)], {duration:quieto ? 1 : 900, easing:"ease-in-out", fill:"forwards"})
+    .finished.catch(() => {}).then(() => { d.remove(); alLlegar(); });
+}
+
+function elegir(tema){
+  if (actual?.audio === tema.audio) return;
+  const anterior = actual, estabaMontado = montado;
+  detener();
+  const mio = turno;
+
+  // El disco anterior vuelve a su funda
+  const fundaAnterior = anterior && buscar(anterior);
+  if (fundaAnterior) {
+    if (estabaMontado) volar(anterior, $("plato"), fundaAnterior.querySelector(".disco"), () => fundaAnterior.classList.remove("fuera"));
+    else fundaAnterior.classList.remove("fuera");
+  }
+
+  actual = tema;
+  sonando = true;
+  $("plato").replaceChildren();
+  $("titulo").textContent = tema.titulo;
+  $("sub").textContent = tema.album + " · con cariño Gusa";
+  $("resena").textContent = tema.resena;
+  $("pausa").disabled = false;
+
+  // El audio arranca dentro del clic para que el navegador lo permita
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if (AC) { ctx ||= new AC(); ctx.resume(); }
+  audio.onerror = () => { if (mio === turno) usarTono(); };
+  audio.src = tema.audio;
+  audio.muted = false;
+  audio.load();
+  reproducir();
+
+  const v = buscar(tema);
+  volar(tema, v.querySelector(".disco"), $("plato"), () => {
+    if (mio !== turno) return;
+    montado = true;
+    const giro = crear("div", "gira");
+    giro.append(disco(actual));
+    $("plato").replaceChildren(giro);
+    pintar();
+  });
+  v.classList.add("fuera");
+  pintar();
+}
+
+function reproducir(){
+  const mio = turno;
+  audio.play().catch(error => {
+    if (mio !== turno || error.name === "AbortError") return;
+    if (error.name === "NotAllowedError") { sonando = false; pintar(); }
+    else usarTono();
+  });
+}
+
+const nivelTono = () => $("volumen").value * .05;
+
+function usarTono(){
+  if (fallo) return;
+  fallo = true;
+  audio.pause();
+  if (ctx) {
+    ganancia = ctx.createGain();
+    ganancia.gain.value = nivelTono();
+    ganancia.connect(ctx.destination);
+    tono = [196, 246.94, 293.66].map(f => {
+      const o = ctx.createOscillator();
+      o.frequency.value = f;
+      o.connect(ganancia);
+      o.start();
+      return o;
+    });
+    sonando ? ctx.resume() : ctx.suspend();
+  }
+  pintar();
+}
+
+function alternar(){
+  if (!actual) return;
+  sonando = !sonando;
+  if (fallo) sonando ? ctx?.resume() : ctx?.suspend();
+  else sonando ? reproducir() : audio.pause();
+  pintar();
+}
+
+function detener(){
+  turno++;
+  audio.onerror = null;
+  audio.pause();
+  tono?.forEach(o => o.stop());
+  ganancia?.disconnect();
+  tono = ganancia = null;
+  sonando = montado = fallo = false;
+  document.querySelectorAll(".volando").forEach(d => d.getAnimations().forEach(a => a.cancel()));
+}
+
+function pintar(){
+  $("tornamesa").classList.toggle("girando", sonando && montado);
+  $("pausa").textContent = !actual || sonando ? "⏸ Pausar" : "▶ Reanudar";
+  $("estado").textContent =
+    !actual ? "Sin audio todavía." :
+    !sonando ? "En pausa." :
+    fallo ? (ctx ? `Falta ${actual.audio}: suena un tono suave.` : "Este navegador no puede reproducir el audio.") :
+    !montado ? "Montando el disco…" : "Sonando · con cariño Gusa 💜";
+}
+
+function reiniciar(){
+  detener();
+  actual = null;
+  $("plato").replaceChildren();
+  $("titulo").textContent = "Tocadiscos listo";
+  $("sub").textContent = "con cariño Gusa";
+  $("resena").textContent = "Elegí un vinilo de la caja para escucharlo.";
+  $("pausa").disabled = true;
+  pintar();
+}
+
+function ir(aSala){
+  $("carta").hidden = aSala;
+  $("sala").hidden = !aSala;
+  scrollTo(0, 0);
+}
+
+SECCIONES_ALBUMES.forEach((s, i) => {
+  const b = crear("button", "", s.corto);
+  b.onclick = () => mostrarAlbum(i);
+  $("pestanas").append(b);
+});
+$("abrir").onclick = () => { reiniciar(); mostrarAlbum(0); ir(true); };
+$("volver").onclick = () => { reiniciar(); ir(false); };
+$("pausa").onclick = $("start").onclick = alternar;
+$("antes").onclick = () => pasar(-1);
+$("despues").onclick = () => pasar(1);
+$("escena").addEventListener("wheel", e => {
+  if (pasar(Math.sign(e.deltaY))) e.preventDefault();
+}, {passive:false});
+// Revisa todas las portadas al abrir y resume en la consola las que faltan
+Promise.all(Object.keys(PORTADAS_POR_ALBUM).map(async clave => await resolverPortada(clave) ? null : clave))
+  .then(resultado => {
+    const faltan = resultado.filter(Boolean);
+    if (faltan.length) console.warn("[portadas] Faltan: " + faltan.map(c => PORTADAS_POR_ALBUM[c] + ".jpg").join(", "));
+    else console.info("[portadas] Se cargaron todas.");
+  });
+audio.volume = $("volumen").value;
+$("volumen").oninput = () => {
+  audio.volume = $("volumen").value;
+  if (ganancia) ganancia.gain.value = nivelTono();
+};
+</script>
+</body>
+</html>
